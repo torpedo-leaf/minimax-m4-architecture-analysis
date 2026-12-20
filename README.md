@@ -8,8 +8,8 @@
 
 ## 阅读方式
 
-- **在线交互版（GitHub Pages）**：仓库 `docs/` 目录已包含编译好的静态交互式网页（基于 `--base ./` 构建）。在 GitHub 仓库 `Settings → Pages` 中选择 `Deploy from a branch` → `main` → `/docs` 即可一键上线。
-  - 浏览器打开后可使用键盘方向键翻页；按 `P`（或访问 `/#/presenter/`）可查看逐页讲者文字讲解。
+- **在线交互版（GitHub Pages）**：直接访问 **[https://torpedo-leaf.github.io/minimax-m4-architecture-analysis/](https://torpedo-leaf.github.io/minimax-m4-architecture-analysis/)**
+  - 浏览器打开后可使用键盘方向键翻页；按 `P`（或访问 [`/#/presenter/`](https://torpedo-leaf.github.io/minimax-m4-architecture-analysis/#/presenter/)）可查看逐页讲者文字讲解。
 - **固定排版 PDF**：直接下载查看 [`pdf/minimax-m4-architecture.pdf`](pdf/minimax-m4-architecture.pdf)。
 - **本地离线浏览交互版**：
   ```bash
