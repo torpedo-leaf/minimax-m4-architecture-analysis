@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="664" height="522" viewBox="40 102 664 522">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#302f2c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#307da9"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#8c5c21"/>
+    </marker>
+    <marker id="arr-magenta" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b8348c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2f6b4f"/>
+    </marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#a3202c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6b468f"/>
+    </marker>
+    <pattern id="diag-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#a3202c" stroke-width="1.2" opacity="0.28"/>
+    </pattern>
+  </defs>
+  <rect x="44" y="106" width="656" height="514" rx="10" fill="#faf8f4" stroke="#d8d3cb" stroke-width="1.3"/>
+  <text x="64" y="136" font-family="'Songti SC', 'Noto Serif CJK SC', 'STSong', Georgia, serif" font-size="15" font-weight="700" fill="#17516d" text-anchor="start">模型落位：生产每 token KV 字节 vs 每请求常驻线性/滑窗状态</text>
+  <rect x="140" y="432" width="250" height="116" rx="4" fill="#d9e8df" stroke="none" stroke-width="1.6"/>
+  <text x="150" y="450" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#2f6b4f" text-anchor="start">高并发甜点区：低 KV + 零/极轻常数状态</text>
+  <line x1="140.0" y1="168" x2="140.0" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="140.0" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">0</text>
+  <line x1="226.7" y1="168" x2="226.7" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="226.66666666666666" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">10</text>
+  <line x1="313.3" y1="168" x2="313.3" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="313.3333333333333" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">20</text>
+  <line x1="400.0" y1="168" x2="400.0" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="400.0" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">30</text>
+  <line x1="486.7" y1="168" x2="486.7" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="486.66666666666663" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">40</text>
+  <line x1="573.3" y1="168" x2="573.3" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="573.3333333333334" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">50</text>
+  <line x1="660.0" y1="168" x2="660.0" y2="548" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="660.0" y="568" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#6e6b64" text-anchor="middle">60</text>
+  <text x="400.0" y="592" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#302f2c" text-anchor="middle">生产低精度每 token 历史 KV（KiB / token，越左越省显存）</text>
+  <line x1="140" y1="522.0" x2="660" y2="522.0" stroke="#2f6b4f" stroke-width="1.5" stroke-dasharray="5,3" opacity="0.72"/>
+  <line x1="135" y1="522.0" x2="140" y2="522.0" stroke="#2f6b4f" stroke-width="1.8"/>
+  <rect x="92" y="512" width="43" height="20" rx="4" fill="#d9e8df" stroke="#2f6b4f" stroke-width="1.2"/>
+  <text x="113.5" y="526" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1e4b36" text-anchor="middle">0 B</text>
+  <text x="214" y="541.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="10.2" font-weight="600" fill="#2f6b4f" text-anchor="middle">▲ 0 B 基线（无常驻状态）</text>
+  <line x1="140" y1="478.0" x2="660" y2="478.0" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="130" y="482.0" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="400" fill="#6e6b64" text-anchor="end">10 MiB</text>
+  <line x1="140" y1="392.2" x2="660" y2="392.2" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="130" y="396.2127659574468" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="400" fill="#6e6b64" text-anchor="end">150 MiB</text>
+  <line x1="140" y1="300.3" x2="660" y2="300.3" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="130" y="304.29787234042556" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="400" fill="#6e6b64" text-anchor="end">300 MiB</text>
+  <line x1="140" y1="208.4" x2="660" y2="208.4" stroke="#d8d3cb" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="130" y="212.38297872340422" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="400" fill="#6e6b64" text-anchor="end">450 MiB</text>
+  <line x1="140" y1="168" x2="140" y2="548" stroke="#302f2c" stroke-width="1.5"/>
+  <line x1="140" y1="548" x2="660" y2="548" stroke="#302f2c" stroke-width="1.5"/>
+  <text x="68" y="358.0" transform="rotate(-90 68 358.0)" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#302f2c" text-anchor="middle">每请求常驻状态（MiB / req，越低越利并发与 PD）</text>
+  <path d="M 460.1 522.0 L 312.5 522.0" fill="none" stroke="#a3202c" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-crimson)"/>
+  <text x="387.2733333333333" y="514" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#a3202c" text-anchor="middle">M3.1→M4: −52%</text>
+  <line x1="147.5" y1="499.7" x2="155.5" y2="495.7" stroke="#307da9" stroke-width="1.1" stroke-dasharray="2,2" opacity="0.75"/>
+  <circle cx="147.5" cy="509.7" r="8" fill="#307da9" stroke="#faf8f4" stroke-width="2"/>
+  <text x="159.54" y="469.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#307da9" text-anchor="start">DeepSeek-V4.1-Flash</text>
+  <text x="159.54" y="482.5" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.2" font-weight="400" fill="#6e6b64" text-anchor="start">0.87 KiB (FP4 KV)</text>
+  <text x="159.54" y="495.5" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.2" font-weight="400" fill="#6e6b64" text-anchor="start">2.8 MiB SWA (FP8)</text>
+  <circle cx="192.3" cy="397.9" r="7" fill="#655e55" stroke="#faf8f4" stroke-width="2"/>
+  <text x="205.5" y="383.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#655e55" text-anchor="start">GLM-5.3-Flash</text>
+  <text x="205.5" y="396.5" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.6" font-weight="400" fill="#6e6b64" text-anchor="start">6.03 KiB (FP8)</text>
+  <text x="205.5" y="409.5" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.6" font-weight="400" fill="#6e6b64" text-anchor="start">140.8 MiB KDA (FP32)</text>
+  <line x1="273.3" y1="211.5" x2="279.3" y2="211.5" stroke="#6b468f" stroke-width="1.1" stroke-dasharray="2,2" opacity="0.75"/>
+  <circle cx="273.3" cy="221.5" r="8" fill="#6b468f" stroke="#faf8f4" stroke-width="2"/>
+  <text x="283.29333333333335" y="193.52680851063826" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#6b468f" text-anchor="start">Kimi-K3 (24L 稠密 MLA)</text>
+  <text x="283.29333333333335" y="207.52680851063826" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#6e6b64" text-anchor="start">15.38 KiB (FP8) · 428.6 MiB KDA (FP32)</text>
+  <line x1="300.1" y1="211.0" x2="314.1" y2="255.5" stroke="#b8348c" stroke-width="1.1" stroke-dasharray="2,2" opacity="0.75"/>
+  <circle cx="300.1" cy="221.5" r="8.5" fill="#b8348c" stroke="#faf8f4" stroke-width="2"/>
+  <text x="318.0733333333333" y="237.52680851063826" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#b8348c" text-anchor="start">Kimi-K3.1-Pro (24L DSA)</text>
+  <text x="318.0733333333333" y="251.52680851063826" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#6e6b64" text-anchor="start">16.97–18.47 KiB (FP8主+MX4/FP8索)</text>
+  <text x="318.0733333333333" y="265.52680851063826" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#6e6b64" text-anchor="start">428.6 MiB KDA (FP32)</text>
+  <line x1="297.5" y1="509.0" x2="339.5" y2="382.0" stroke="#a3202c" stroke-width="1.1" stroke-dasharray="2,2" opacity="0.75"/>
+  <circle cx="297.5" cy="522.0" r="16" fill="#efdcda" stroke="#a3202c" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <circle cx="297.5" cy="522.0" r="11" fill="#a3202c" stroke="#faf8f4" stroke-width="2"/>
+  <text x="343.47333333333336" y="357" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#a3202c" text-anchor="start">MiniMax-M4 (MSA2)</text>
+  <text x="343.47333333333336" y="371" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#6e6b64" text-anchor="start">18.13–18.20 KiB (FP8主+FP4索)</text>
+  <text x="343.47333333333336" y="385" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1e4b36" text-anchor="start">0 B 常驻状态</text>
+  <line x1="469.1" y1="513.0" x2="463.1" y2="476.0" stroke="#b78545" stroke-width="1.1" stroke-dasharray="2,2" opacity="0.75"/>
+  <circle cx="469.1" cy="522.0" r="7" fill="#b78545" stroke="#faf8f4" stroke-width="2"/>
+  <text x="463.0733333333333" y="445" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#b78545" text-anchor="middle">MiniMax-M3.1-Flash</text>
+  <text x="463.0733333333333" y="459" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.2" font-weight="400" fill="#6e6b64" text-anchor="middle">37.97 KiB (NVFP4)</text>
+  <text x="463.0733333333333" y="472" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.2" font-weight="700" fill="#1e4b36" text-anchor="middle">0 B 常驻状态</text>
+  <circle cx="596.6" cy="522.0" r="8" fill="#655e55" stroke="#faf8f4" stroke-width="2"/>
+  <text x="616" y="478" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#655e55" text-anchor="end">GLM-5.3</text>
+  <text x="616" y="492" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.2" font-weight="400" fill="#6e6b64" text-anchor="end">52.68 KiB (FP8)</text>
+  <text x="616" y="505" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.2" font-weight="700" fill="#1e4b36" text-anchor="end">0 B 常驻状态</text>
+</svg>

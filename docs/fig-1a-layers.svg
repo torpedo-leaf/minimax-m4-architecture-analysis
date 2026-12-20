@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="232" viewBox="40 94 1320 232">
+  <defs>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#302f2c"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#307da9"/>
+    </marker>
+    <marker id="arr-ochre" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#8c5c21"/>
+    </marker>
+    <marker id="arr-magenta" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#b8348c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2f6b4f"/>
+    </marker>
+    <marker id="arr-crimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#a3202c"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6b468f"/>
+    </marker>
+    <pattern id="diag-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#a3202c" stroke-width="1.2" opacity="0.28"/>
+    </pattern>
+  </defs>
+  <rect x="44" y="98" width="1312" height="224" rx="10" fill="#faf8f4" stroke="#d8d3cb" stroke-width="1.3"/>
+  <text x="64" y="124" font-family="'Songti SC', 'Noto Serif CJK SC', 'STSong', Georgia, serif" font-size="15.5" font-weight="700" fill="#17516d" text-anchor="start">全局 68 层三段排布（0 起编号）</text>
+  <rect x="64" y="144" width="134" height="54" rx="6" fill="#e9e5de" stroke="#655e55" stroke-width="1.4"/>
+  <text x="131" y="167" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#302f2c" text-anchor="middle">Text Embed</text>
+  <text x="131" y="185" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="400" fill="#6e6b64" text-anchor="middle">h = 7,168</text>
+  <rect x="64" y="210" width="134" height="72" rx="6" fill="#e8dff0" stroke="#6b468f" stroke-width="1.4"/>
+  <rect x="76" y="226" width="9" height="9" rx="1.5" fill="#6b468f" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="87" y="226" width="9" height="9" rx="1.5" fill="#faf8f4" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="98" y="226" width="9" height="9" rx="1.5" fill="#6b468f" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="76" y="237" width="9" height="9" rx="1.5" fill="#faf8f4" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="87" y="237" width="9" height="9" rx="1.5" fill="#6b468f" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="98" y="237" width="9" height="9" rx="1.5" fill="#faf8f4" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="76" y="248" width="9" height="9" rx="1.5" fill="#6b468f" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="87" y="248" width="9" height="9" rx="1.5" fill="#faf8f4" stroke="#6b468f" stroke-width="0.8"/>
+  <rect x="98" y="248" width="9" height="9" rx="1.5" fill="#6b468f" stroke="#6b468f" stroke-width="0.8"/>
+  <text x="153" y="239" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#6b468f" text-anchor="middle">32L ViT-H</text>
+  <text x="153" y="256" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#302f2c" text-anchor="middle">3D RoPE</text>
+  <text x="153" y="271" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="10.5" font-weight="400" fill="#6e6b64" text-anchor="middle">2×2 合并</text>
+  <path d="M 198 171 L 222 171 L 222 206 L 246 206" fill="none" stroke="#302f2c" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+  <path d="M 198 246 L 222 246 L 222 206" fill="none" stroke="#6b468f" stroke-width="1.6"/>
+  <rect x="250" y="148" width="44" height="126" rx="6" fill="#dde9ef" stroke="#307da9" stroke-width="1.6"/>
+  <text x="272" y="174" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#307da9" text-anchor="middle">L0</text>
+  <rect x="256" y="186" width="32" height="34" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="272" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="256" y="226" width="32" height="38" rx="3" fill="#faf8f4" stroke="#307da9" stroke-width="1.1"/>
+  <text x="272" y="249" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#302f2c" text-anchor="middle">Dense</text>
+  <rect x="304" y="148" width="44" height="126" rx="6" fill="#dde9ef" stroke="#307da9" stroke-width="1.6"/>
+  <text x="326" y="174" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#307da9" text-anchor="middle">L1</text>
+  <rect x="310" y="186" width="32" height="34" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="326" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="310" y="226" width="32" height="38" rx="3" fill="#faf8f4" stroke="#307da9" stroke-width="1.1"/>
+  <text x="326" y="249" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#302f2c" text-anchor="middle">Dense</text>
+  <text x="299" y="140" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#307da9" text-anchor="middle">无前瞻 (2L)</text>
+  <rect x="382" y="148" width="44" height="126" rx="6" fill="#d9e8df" stroke="#2f6b4f" stroke-width="1.6"/>
+  <text x="404" y="174" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#2f6b4f" text-anchor="middle">L2</text>
+  <rect x="388" y="186" width="32" height="34" rx="3" fill="#2f6b4f" stroke="none" stroke-width="1.6"/>
+  <text x="404" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="388" y="226" width="32" height="38" rx="3" fill="#faf8f4" stroke="#2f6b4f" stroke-width="1.1"/>
+  <text x="404" y="249" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#302f2c" text-anchor="middle">Dense</text>
+  <rect x="436" y="148" width="44" height="126" rx="6" fill="#d9e8df" stroke="#2f6b4f" stroke-width="1.6"/>
+  <text x="458" y="174" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#2f6b4f" text-anchor="middle">L3</text>
+  <rect x="442" y="186" width="32" height="34" rx="3" fill="#2f6b4f" stroke="none" stroke-width="1.6"/>
+  <text x="458" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="442" y="226" width="32" height="38" rx="3" fill="#faf8f4" stroke="#2f6b4f" stroke-width="1.1"/>
+  <text x="458" y="249" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#302f2c" text-anchor="middle">Dense</text>
+  <text x="431" y="140" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#2f6b4f" text-anchor="middle">2L 前瞻 Dense</text>
+  <line x1="348" y1="211" x2="379" y2="211" stroke="#302f2c" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+  <line x1="480" y1="211" x2="512" y2="211" stroke="#302f2c" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+  <rect x="516" y="144" width="590" height="134" rx="8" fill="#f0e3cd" stroke="#8c5c21" stroke-width="1.8"/>
+  <rect x="528" y="130" width="248" height="22" rx="4" fill="#8c5c21" stroke="#8c5c21" stroke-width="1.2"/>
+  <text x="652.0" y="145.14" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" fill="#ffffff" text-anchor="middle">L4 – L67 · 64 层 MoE（98.5% 参）</text>
+  <rect x="530" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="552" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L4</text>
+  <rect x="535" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="552" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="535" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="552" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <rect x="584" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="606" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L5</text>
+  <rect x="589" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="606" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="589" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="606" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <rect x="638" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="660" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L6</text>
+  <rect x="643" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="660" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="643" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="660" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <rect x="692" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="714" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L7</text>
+  <rect x="697" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="714" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="697" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="714" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <rect x="748" y="162" width="24" height="102" rx="4" fill="#faf8f4" stroke="#b78545" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <rect x="782" y="162" width="24" height="102" rx="4" fill="#faf8f4" stroke="#b78545" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <rect x="816" y="162" width="24" height="102" rx="4" fill="#faf8f4" stroke="#b78545" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <rect x="850" y="162" width="24" height="102" rx="4" fill="#faf8f4" stroke="#b78545" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <rect x="884" y="162" width="24" height="102" rx="4" fill="#faf8f4" stroke="#b78545" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <text x="830" y="218" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12" font-weight="700" fill="#8c5c21" text-anchor="middle">× 57 层同构</text>
+  <rect x="936" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="958" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L65</text>
+  <rect x="941" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="958" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="941" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="958" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <rect x="990" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="1012" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L66</text>
+  <rect x="995" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="1012" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="995" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="1012" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <rect x="1044" y="160" width="44" height="106" rx="5" fill="#faf8f4" stroke="#8c5c21" stroke-width="1.4"/>
+  <text x="1066" y="180" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#8c5c21" text-anchor="middle">L67</text>
+  <rect x="1049" y="188" width="34" height="30" rx="3" fill="#307da9" stroke="none" stroke-width="1.6"/>
+  <text x="1066" y="207" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#ffffff" text-anchor="middle">MSA2</text>
+  <rect x="1049" y="224" width="34" height="34" rx="3" fill="#8c5c21" stroke="none" stroke-width="1.6"/>
+  <text x="1066" y="245" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">MoE</text>
+  <path d="M 272 274 C 272 308, 400 308, 404 276" fill="none" stroke="#b8348c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#arr-magenta)"/>
+  <path d="M 404 274 C 404 308, 548 308, 552 276" fill="none" stroke="#b8348c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#arr-magenta)"/>
+  <path d="M 552 274 C 552 308, 656 308, 660 276" fill="none" stroke="#b8348c" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#arr-magenta)"/>
+  <text x="468" y="313" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#b8348c" text-anchor="middle">2-Layer Lookahead 跳跃传递 x&#x27;_{n-2}（经 3-slot 环）</text>
+  <line x1="1106" y1="186" x2="1138" y2="186" stroke="#302f2c" stroke-width="1.6" marker-end="url(#arr-ink)"/>
+  <rect x="1142" y="152" width="192" height="56" rx="6" fill="#e9e5de" stroke="#655e55" stroke-width="1.4"/>
+  <text x="1238" y="175" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#302f2c" text-anchor="middle">RMSNorm → LM Head</text>
+  <text x="1238" y="194" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="11" font-weight="400" fill="#6e6b64" text-anchor="middle">BF16 输出 logits</text>
+  <path d="M 1106 248 L 1138 248" fill="none" stroke="#6b468f" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#arr-purple)"/>
+  <rect x="1142" y="218" width="192" height="64" rx="6" fill="#e8dff0" stroke="#6b468f" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <rect x="1152" y="228" width="11" height="44" rx="2" fill="#6b468f" stroke="#faf8f4" stroke-width="0.8"/>
+  <rect x="1167" y="228" width="11" height="44" rx="2" fill="#6b468f" stroke="#faf8f4" stroke-width="0.8"/>
+  <rect x="1182" y="228" width="11" height="44" rx="2" fill="#6b468f" stroke="#faf8f4" stroke-width="0.8"/>
+  <rect x="1197" y="228" width="11" height="44" rx="2" fill="#6b468f" stroke="#faf8f4" stroke-width="0.8"/>
+  <rect x="1212" y="228" width="11" height="44" rx="2" fill="#6b468f" stroke="#faf8f4" stroke-width="0.8"/>
+  <text x="1280" y="245" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#6b468f" text-anchor="middle">5L DSpark</text>
+  <text x="1280" y="265" font-family="'Menlo', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#302f2c" text-anchor="middle">Dense (~3G)</text>
+</svg>
