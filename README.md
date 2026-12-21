@@ -16,7 +16,12 @@
   python3 -m http.server 8080 --directory docs
   # 打开 http://localhost:8080/
   ```
-- **演示源码**：位于 [`slides/`](slides/)（Slidev Markdown + Vue 3 矢量图表组件 + SVG 资产；使用自定义 Paper & Ink Slidev 主题运行时构建）。
+- **演示源码**：位于 [`slides/`](slides/)（Slidev Markdown + Vue 3 矢量图表组件 + SVG 资产），使用开源共享运行时 **[paper-ink-slides](https://github.com/torpedo-leaf/paper-ink-slides)** 构建。
+  ```bash
+  # 安装 paper-ink-slides 并将 pi-slides 链接到 PATH 后：
+  pi-slides dev ./slides                                  # 本地热更新预览（讲者视图 /#/presenter/）
+  pi-slides release ./slides --name minimax-m4 --out /tmp/minimax-m4-release
+  ```
 
 ---
 
