@@ -10,7 +10,7 @@
 [![PDF 下载](https://img.shields.io/badge/PDF-13%20Slides-7b4e1e?style=flat-square)](pdf/minimax-m4-architecture.pdf)
 [![Built with paper-ink-slides](https://img.shields.io/badge/built%20with-paper--ink--slides-2d6a4f?style=flat-square)](https://github.com/torpedo-leaf/paper-ink-slides)
 [![Cutoff 2026-12-10](https://img.shields.io/badge/cutoff-2026--12--10-6e6b64?style=flat-square)](#资料来源)
-[![License: CC BY 4.0 / MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MIT-302f2c?style=flat-square)](LICENSE)
+[![License: CC BY 4.0 / MITNC-1.0](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MITNC--1.0-8b2635?style=flat-square)](LICENSE)
 
 **简体中文** · [English](README.en.md)
 
@@ -108,4 +108,4 @@
 - **免责声明**：本仓库为独立技术分析与公开资料梳理，**非 MiniMax 官方出品**，亦不代表任何机构立场。文稿中引用的第三方模型名称、商标及 Logo（`minimax-logo.svg`）版权均归其各自权利人所有。
 - **许可协议**：
   - 文稿内容、讲者备注、PDF 及原创技术图表采用 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 许可协议（转载或引用请保留出处）。
-  - 页面与图表组件代码（`slides/components/`、`slides/data/`）采用 **[MIT License](LICENSE)** 许可协议。
+  - 页面与图表组件代码（`slides/components/`、`slides/data/`）采用 **[MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE)**（SPDX: `LicenseRef-MITNC-1.0`，源自 [`the-shop/mitnc`](https://github.com/the-shop/mitnc)）。

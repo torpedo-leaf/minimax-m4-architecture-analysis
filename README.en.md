@@ -10,7 +10,7 @@
 [![PDF Download](https://img.shields.io/badge/PDF-13%20Slides-7b4e1e?style=flat-square)](pdf/minimax-m4-architecture.pdf)
 [![Built with paper-ink-slides](https://img.shields.io/badge/built%20with-paper--ink--slides-2d6a4f?style=flat-square)](https://github.com/torpedo-leaf/paper-ink-slides)
 [![Cutoff 2026-12-10](https://img.shields.io/badge/cutoff-2026--12--10-6e6b64?style=flat-square)](#sources)
-[![License: CC BY 4.0 / MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MIT-302f2c?style=flat-square)](LICENSE)
+[![License: CC BY 4.0 / MITNC-1.0](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MITNC--1.0-8b2635?style=flat-square)](LICENSE)
 
 [简体中文](README.md) · **English**
 
@@ -87,4 +87,4 @@ All architectural parameters and comparisons are compiled from public documents 
 - **Disclaimer**: This repository is an independent technical analysis compiled from public materials. It is **not affiliated with or endorsed by MiniMax**. All third-party model names, trademarks, and logos (`minimax-logo.svg`) remain the property of their respective owners.
 - **Dual License**:
   - Slides, speaker notes, PDF, and original diagrams: **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
-  - Slide & visualization component source code (`slides/components/`, `slides/data/`): **[MIT License](LICENSE)**
+  - Slide & visualization component source code (`slides/components/`, `slides/data/`): **[MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE)** (SPDX: `LicenseRef-MITNC-1.0`, derived from [`the-shop/mitnc`](https://github.com/the-shop/mitnc))
